@@ -10,7 +10,6 @@
         <f:content>
             <f:GridContainer class='tileContainer'>
                 <f:items>
-                    <core:Fragment fragmentName='planner.pages.home.components.TrainingTile' />
                     <core:Fragment fragmentName='planner.pages.home.components.StartedTodoTile' />
                 </f:items>
             </f:GridContainer>

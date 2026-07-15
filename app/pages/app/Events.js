@@ -1,9 +1,7 @@
 sap.ui.define([
     'planner/pages/app/logic/CommonService',
-    'planner/pages/app/logic/TodoService',
-    'planner/pages/app/logic/GymService',
-    'planner/pages/app/logic/ArmaService'
-], (CommonService, TodoService, GymService, ArmaService) => {
+    'planner/pages/app/logic/TodoService'
+], (CommonService, TodoService) => {
     'use strict';
 
     return {
@@ -32,17 +30,7 @@ sap.ui.define([
                 { id: this.EVENT.TODO.UPDATE_ITEM, fnc: TodoService.TodoItem.update },
                 { id: this.EVENT.TODO.DELETE_COMPLETED_ITEMS, fnc: TodoService.TodoItem.deleteCompleted },
                 { id: this.EVENT.TODO.UPDATE_ITEM_STATUS, fnc: TodoService.TodoItem.updateStatus },
-                { id: this.EVENT.TODO.MOVE_ITEM, fnc: TodoService.TodoItem.move },
-
-                { id: this.EVENT.GYM.CREATE_TRAINING, fnc: GymService.Training.create },
-                { id: this.EVENT.GYM.DELETE_TRAINING, fnc: GymService.Training.delete },
-
-                { id: this.EVENT.GYM.SETTLE, fnc: GymService.settle },
-                { id: this.EVENT.GYM.GET_TOTAL_COST, fnc: GymService.getTotalCost },
-
-                { id: this.EVENT.ARMA.CREATE_SQFTAG, fnc: ArmaService.SqfTag.create },
-                { id: this.EVENT.ARMA.DELETE_SQFTAG, fnc: ArmaService.SqfTag.delete }
-
+                { id: this.EVENT.TODO.MOVE_ITEM, fnc: TodoService.TodoItem.move }
             ].forEach(oEvent => this.subscribe(oEvent.id, oEvent.fnc));
         },
 

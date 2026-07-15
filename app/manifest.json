@@ -35,11 +35,6 @@
                 "uri": "/odata/v4/gym/",
                 "type": "OData",
                 "settings": { "odataVersion": "4.0" }
-            },
-            "armaService": {
-                "uri": "/odata/v4/arma/",
-                "type": "OData",
-                "settings": { "odataVersion": "4.0" }
             }
         }
     },
@@ -61,9 +56,7 @@
         "models": {
             "common": { "dataSource": "commonService", "type": "sap.ui.model.odata.v4.ODataModel" },
             "home": { "dataSource": "homeService", "type": "sap.ui.model.odata.v4.ODataModel" },
-            "todo": { "dataSource": "todoService", "type": "sap.ui.model.odata.v4.ODataModel" },
-            "gym": { "dataSource": "gymService", "type": "sap.ui.model.odata.v4.ODataModel" },
-            "arma": { "dataSource": "armaService", "type": "sap.ui.model.odata.v4.ODataModel" }
+            "todo": { "dataSource": "todoService", "type": "sap.ui.model.odata.v4.ODataModel" }
         },
         "rootView": {
             "viewName": "planner.pages.app.App",
@@ -97,23 +90,6 @@
                     "pattern": "todo/{id}/:layout:",
                     "name": "todoDetail",
                     "target": ["todoMaster", "todoDetail"]
-                },
-
-                {
-                    "pattern": "gym",
-                    "name": "gym",
-                    "target": ["gym"]
-                },
-
-                {
-                    "pattern": "sqf",
-                    "name": "sqfMaster",
-                    "target": ["sqfMaster"]
-                },
-                {
-                    "pattern": "sqf/{name}/:layout:",
-                    "name": "sqfDetail",
-                    "target": ["sqfMaster", "sqfDetail"]
                 }
             ],
             "targets": {
@@ -136,32 +112,6 @@
                 },
                 "todoDetail": {
                     "name": "todo.detail.TodoDetail",
-                    "controlAggregation": "midColumnPages",
-                    "placeholder": {
-                        "html": "sap/fe/placeholder/view/PlaceholderOP.fragment.html",
-                        "autoClose": true
-                    }
-                },
-
-                "gym": {
-                    "name": "gym.Gym",
-                    "controlAggregation": "beginColumnPages",
-                    "placeholder": {
-                        "html": "sap/fe/placeholder/view/PlaceholderOP.fragment.html",
-                        "autoClose": true
-                    }
-                },
-
-                "sqfMaster": {
-                    "name": "sqf.master.SqfMaster",
-                    "controlAggregation": "beginColumnPages",
-                    "placeholder": {
-                        "html": "sap/fe/placeholder/view/PlaceholderLR.fragment.html",
-                        "autoClose": true
-                    }
-                },
-                "sqfDetail": {
-                    "name": "sqf.detail.sqfDetail",
                     "controlAggregation": "midColumnPages",
                     "placeholder": {
                         "html": "sap/fe/placeholder/view/PlaceholderOP.fragment.html",

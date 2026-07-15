@@ -17,16 +17,6 @@
                     icon='sap-icon://activities'
                     text='Мои Дела'
                     key='todoMaster' />
-
-                <NavigationListItem
-                    icon='sap-icon://physical-activity'
-                    text='Тренировки'
-                    key='gym' />
-
-                <NavigationListItem
-                    icon='sap-icon://syntax'
-                    text='ArmA: SQF Документация'
-                    key='sqf' />
             </items>
         </NavigationList>
     </SideNavigation>

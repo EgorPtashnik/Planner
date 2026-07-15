@@ -9,31 +9,15 @@
         visible='{= !%{device>/system/phone} }'
         selectedKey='{/selectedRoute}'>
         <items>
-            <IconTabSeparator />
-
             <IconTabFilter
                 icon='sap-icon://home'
                 text='Главная'
                 key='home' />
-            <IconTabSeparator />
 
             <IconTabFilter
                 icon='sap-icon://activities'
                 text='Мои Дела'
                 key='todoMaster' />
-            <IconTabSeparator />
-
-            <IconTabFilter
-                icon='sap-icon://physical-activity'
-                text='Тренировки'
-                key='gym' />
-            <IconTabSeparator />
-
-            <IconTabFilter
-                icon='sap-icon://syntax'
-                text='ArmA: SQF Документация'
-                key='sqfMaster' />
-            <IconTabSeparator />
         </items>
     </IconTabHeader>
 
